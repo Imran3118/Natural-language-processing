@@ -1,8 +1,8 @@
 summa dhan create pandren
-<<<<<<< HEAD
+
 yenna soldradhu therila
 heyyyy boyyyyy
-=======
+
 yenna soldradhu therila 
 en pandren nu  therila ana pandren
->>>>>>> 5bc139d4711d6d3395ad2c2a2e6d84a72b591487
+
